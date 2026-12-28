@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="profile/cards/header.svg" alt="Saeed Ansari: Bug Bounty Hunter & Security Researcher" width="860"/>
+<img src="profile/cards/header.png" alt="Saeed Ansari: Bug Bounty Hunter & Security Researcher" width="860"/>
 
 <img src="profile/cards/about.svg" alt="About Saeed Ansari, as a git log" width="860"/>
 
